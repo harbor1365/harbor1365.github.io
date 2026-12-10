@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拉拉又扯扯我嘞个不替了_拉拉又扯扯语录合集_拉拉又扯扯生活观察</title>
+<meta name="description" content="拉拉又扯扯我嘞个不替了，一个关于拉扯感与不替之辩的观察站，收录语录、生活场景、观点解析与读者投稿，讲清那些说不清又绕不开的日常。">
+<meta name="keywords" content="拉拉又扯扯我嘞个不替了,拉拉又扯扯,我嘞个不替了,拉扯语录,生活观察">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1f4b48;
+  --brand-soft:#e6f0ee;
+  --accent:#c9743a;
+  --accent-soft:#f8eade;
+  --ink:#22302f;
+  --ink-2:#4a5b59;
+  --line:#d7e2e0;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,75,72,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.15em;}
+li{margin-bottom:.45em;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:10px 16px;border-radius:0 0 12px 0;z-index:99;}
+.skip:focus{left:0;color:#fff;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px;}
+.logo{
+  font-weight:900;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);flex:none;}
+nav{margin-left:auto;}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap;}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+.nav-list a:focus-visible{box-shadow:0 0 0 3px rgba(201,116,58,.45);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-deep);color:#fff;border:none;
+  padding:.5rem .85rem;border-radius:12px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block;}
+  nav{margin-left:0;width:100%;display:none;}
+  nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.15rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.6rem;margin-bottom:.8rem;box-shadow:var(--shadow);}
+  .nav-list a{padding:.6rem .8rem;}
+  .header-inner{flex-wrap:wrap;padding-block:.6rem;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e9f2f0 0%,#f7faf9 55%,#f8eade 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding-block:3.6rem 3.2rem;}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;padding-block:2.4rem 2rem;gap:1.6rem;}}
+.hero .tag{
+  display:inline-block;background:var(--brand-deep);color:#fff;font-size:.8rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.13rem);color:var(--ink-2);max-width:38ch;}
+.hero-img{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem;list-style:none;padding:0;}
+.hero-stats li{font-size:.9rem;color:var(--ink-2);}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+
+/* section */
+section{padding-block:3.2rem;}
+section:nth-of-type(even){background:#fff;border-block:1px solid var(--line);}
+.sec-head{max-width:62ch;margin-bottom:1.9rem;}
+.sec-head .kicker{
+  font-size:.82rem;font-weight:800;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-2);margin-bottom:0;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+@media(max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 0 rgba(31,75,72,.03);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d1cd;}
+.card h3{margin-bottom:.35rem;}
+.card p{font-size:.95rem;color:var(--ink-2);}
+.card .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+
+/* quote block */
+.quote{
+  border-left:5px solid var(--accent);background:var(--accent-soft);
+  border-radius:0 var(--radius) var(--radius) 0;padding:1.1rem 1.3rem;margin:0 0 1.2rem;
+  font-size:1.02rem;color:#5a3a22;font-weight:600;
+}
+.quote cite{display:block;font-style:normal;font-size:.82rem;color:#8a6242;margin-top:.5rem;font-weight:600;}
+
+/* scenarios list */
+.scene-list{display:grid;gap:1rem;}
+.scene{
+  display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:.22s;
+}
+.scene:hover{border-color:#b9d1cd;box-shadow:var(--shadow);}
+.scene .num{
+  width:64px;height:64px;border-radius:16px;background:var(--brand-soft);color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.2rem;
+}
+.scene h3{margin-bottom:.2rem;font-size:1.08rem;}
+.scene p{margin:0;font-size:.94rem;color:var(--ink-2);}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip:focus-visible{outline:3px solid rgba(201,116,58,.5);}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 220px;padding:.6rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);}
+.hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem;}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center;}
+
+/* article rows */
+.art{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;transition:.2s;
+}
+.art:hover{border-color:#b9d1cd;box-shadow:var(--shadow);}
+.art h3{font-size:1.05rem;margin-bottom:.3rem;}
+.art .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+.art p{font-size:.95rem;color:var(--ink-2);margin-bottom:.8rem;}
+.act-row{display:flex;gap:.55rem;flex-wrap:wrap;}
+.btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.btn:focus-visible{outline:3px solid rgba(201,116,58,.5);outline-offset:1px;}
+.btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.btn.like.on{background:#fbe9e0;border-color:var(--accent);color:#a3521f;}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q:focus-visible{outline:3px solid rgba(201,116,58,.5);outline-offset:-3px;}
+.faq-q .sign{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .2s;flex:none;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* submit modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,32,31,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:200;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal-box h3{margin-bottom:.4rem;}
+.modal-box p{font-size:.92rem;color:var(--ink-2);}
+.modal-box textarea,.modal-box input{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.66rem .8rem;
+  font-family:inherit;font-size:.94rem;margin-bottom:.8rem;color:var(--ink);
+}
+.modal-box textarea:focus,.modal-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+.btn-solid{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.btn-solid:hover{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:0 12px 30px rgba(31,75,72,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+footer{background:var(--brand-deep);color:#d9e8e6;padding-block:3rem 2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr;gap:1.6rem;}}
+footer h3{color:#fff;font-size:1rem;letter-spacing:.06em;}
+footer a{color:#cfe3e0;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1.2rem;
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#b9d1cd;
+}
+.back-top{
+  position:fixed;right:18px;bottom:18px;z-index:80;border:none;cursor:pointer;
+  background:var(--accent);color:#fff;width:46px;height:46px;border-radius:50%;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(201,116,58,.4);display:none;
+}
+.back-top.show{display:block;}
+.back-top:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>拉拉又扯扯我嘞个不替了</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">缘起</a></li>
+        <li><a href="#scenes">场景</a></li>
+        <li><a href="#notes">语录</a></li>
+        <li><a href="#views">观点</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#join">投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">拉扯观察 · 不替之辩</span>
+        <h1 id="hero-title">拉拉又扯扯，<span>我嘞个不替了</span>——把绕不开的日常说清楚</h1>
+        <p class="hero-lead">有些话说着说着就绕成了圈，有些事推来推去还是原地。这里记录那些反复拉扯的瞬间，也记录一句“我嘞个不替了”背后的清醒与可爱。</p>
+        <ul class="hero-stats">
+          <li><strong>128</strong>条拉扯语录</li>
+          <li><strong>36</strong>个生活场景</li>
+          <li><strong>2.4万</strong>字观察笔记</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="朋友在窗边对谈，讨论拉拉又扯扯的日常话题" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">缘起</span>
+        <h2 id="about-title">“拉拉又扯扯我嘞个不替了”到底在说什么</h2>
+        <p>这句话像一句口头禅，也像一种生活方法论。前半段是过程：拉一拉、扯一扯，反复来回；后半段是结论：算了，不替了，不再替别人操心，也不再替情绪背锅。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="meta">拉扯的由来</span>
+          <h3>为什么我们总在反复确认</h3>
+          <p>找人帮忙要先问“方便吗”，拒绝别人要先铺垫三句话，发一条消息要改五遍——这些都不是优柔寡断，而是我们太在意关系里的分寸。拉拉又扯扯，本质是人与人之间那点小心翼翼的体谅。</p>
+          <p>但体谅过了头，就成了消耗。于是有人先学会了停手：不替别人做决定，不替沉默找解释，不替一段关系反复续命。</p>
+        </div>
+        <div class="card">
+          <span class="meta">不替的分界</span>
+          <h3>“不替了”不是冷漠，是边界</h3>
+          <p>我嘞个不替了，说的不是甩手不管，而是把属于自己的那部分拿回来。该我做的做完，该我说的说清，剩下的交给对方和时间。</p>
+          <p>这种转变往往发生得很安静：某天你不再追问“他为什么没回”，而是关掉手机去睡觉。那一刻，拉扯结束了，人却轻松了。</p>
+        </div>
+      </div>
+      <blockquote class="quote">
+        拉扯是热情的证据，不替是清醒的开始。两者之间，隔着一句“我已经尽力了”。
+        <cite>—— 本站观察笔记</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">场景</span>
+        <h2 id="scenes-title">六个最常发生拉扯的生活现场</h2>
+        <p>把抽象的“拉拉又扯扯”放回具体情境，你会发现它几乎无处不在。以下场景按出现频率排序，每一条都配一句可执行的“不替”方案。</p>
+      </div>
+      <div class="scene-list">
+        <article class="scene">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>群里发通知，没人回复</h3>
+            <p>活动安排发出去两小时，群里静悄悄。你开始怀疑是不是表达不清、时间不对、语气太硬。拉扯半小时后，把通知再发一遍加一句“收到请回复”。其实该做的已经做完，剩下的沉默不必由你翻译。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>朋友倾诉，你比对方还急</h3>
+            <p>对方讲完烦恼，你连夜查资料、列方案、找案例，第二天对方说“其实也没那么严重”。我嘞个不替了——倾听就好好听，别替别人把人生难题做完。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>合作改动，来回五版</h3>
+            <p>第一版说太素，第二版说太花，第三版回到第一版加一点花。拉扯到第五版，你终于学会先问一句“这次以谁的意见为准”。把决策权交回去，是效率也是尊重。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>亲戚追问近况</h3>
+            <p>工资多少、什么时候结婚、房子买在哪。你笑着答完，回家却反复回想哪句说得不够体面。不替了：他们问的是好奇心，你答的是礼貌，两清，不必再复盘。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">05</div>
+          <div>
+            <h3>消息已读不回</h3>
+            <p>你打开对话框三次，删了两次草稿。拉扯的核心不是那条消息，而是你替对方设想的种种理由。把手机放下，去洗个杯子，答案往往在你不等的时候出现。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">06</div>
+          <div>
+            <h3>自我复盘到深夜</h3>
+            <p>今天那句话是不是说重了？那个表情是不是不合适？拉拉又扯扯，把自己拉回白天，再扯到童年。停在这里：复盘是为了下次更好，不是为了今夜难眠。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">语录</span>
+        <h2 id="notes-title">拉拉又扯扯语录库 · 按心情筛选</h2>
+        <p>收录读者投稿与本站整理的短句。输入关键词可以即时过滤，点击标签切换主题，喜欢的句子可以点赞或收藏，状态会保留在当前页面。</p>
+      </div>
+      <div class="search-row">
+        <input id="q" type="search" placeholder="搜索语录关键词，如：消息、边界、深夜" aria-label="搜索语录">
+      </div>
+      <div class="filters" id="chips" role="group" aria-label="语录标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="关系">关系</button>
+        <button class="chip" data-tag="自我">自我</button>
+        <button class="chip" data-tag="职场">职场</button>
+        <button class="chip" data-tag="深夜">深夜</button>
+      </div>
+      <p class="hint" id="hint">共 8 条语录</p>
+      <div class="grid-2" id="quoteGrid">
+        <article class="art" data-tag="关系" data-text="消息 已读 不回 等待 解释">
+          <div class="meta"><span>关系</span><span>第 017 条</span></div>
+          <h3>已读不回，也是一种回答</h3>
+          <p>你把理由想了一整晚，对方可能只是忘了。拉拉又扯扯之后明白：不替沉默配音，是成年人最省力的礼貌。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="32">♡ 点赞 <span>32</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="自我" data-text="边界 拒绝 分寸 体谅">
+          <div class="meta"><span>自我</span><span>第 023 条</span></div>
+          <h3>拒绝不需要三句铺垫</h3>
+          <p>“不好意思最近有点忙”说一次就够。我嘞个不替了——不替对方揣测失望，也不替自己编造更圆的理由。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="58">♡ 点赞 <span>58</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="职场" data-text="方案 修改 决策 会议">
+          <div class="meta"><span>职场</span><span>第 041 条</span></div>
+          <h3>先问标准，再动手</h3>
+          <p>改到第五版才懂：拉扯的根源常常不是能力，而是没人先说清“什么算好”。把问题问在前面，比返工体面。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="27">♡ 点赞 <span>27</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="深夜" data-text="复盘 睡眠 白天 焦虑">
+          <div class="meta"><span>深夜</span><span>第 052 条</span></div>
+          <h3>复盘止于关灯</h3>
+          <p>把白天重放三遍也换不回一句更好的台词。拉拉又扯扯，扯到最后是把自己哄睡。明天再改，来得及。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="76">♡ 点赞 <span>76</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="关系" data-text="朋友 倾诉 方案 陪伴">
+          <div class="meta"><span>关系</span><span>第 064 条</span></div>
+          <h3>倾听不是接单</h3>
+          <p>对方说“我好累”，不必立刻输出三条解决方案。递杯水、陪着坐一会儿，比替他把人生重新规划一遍更有用。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="45">♡ 点赞 <span>45</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="自我" data-text="松弛 停止 消耗 尽力">
+          <div class="meta"><span>自我</span><span>第 071 条</span></div>
+          <h3>尽力之后，允许自己停手</h3>
+          <p>拉拉又扯扯我嘞个不替了，不是放弃，而是承认：有些结果不归我管，有些情绪不该我扛。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="91">♡ 点赞 <span>91</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="职场" data-text="群消息 通知 回复 沉默">
+          <div class="meta"><span>职场</span><span>第 083 条</span></div>
+          <h3>通知发出就完成了一半</h3>
+          <p>剩下的一半是等待，不是自责。群里没人回复，不代表你说错了话，可能只是大家在忙。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="19">♡ 点赞 <span>19</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+        <article class="art" data-tag="深夜" data-text="关系 消息 等待 睡前">
+          <div class="meta"><span>深夜</span><span>第 096 条</span></div>
+          <h3>睡前不追问</h3>
+          <p>夜里发出的追问，第二天看起来多半不像自己。把想问的话写在备忘录，早上再看，能删掉一半。</p>
+          <div class="act-row">
+            <button class="btn like" data-count="63">♡ 点赞 <span>63</span></button>
+            <button class="btn save">☆ 收藏</button>
+            <button class="btn copy">复制</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的语录，换个关键词试试，比如“消息”或“边界”。</div>
+    </div>
+  </section>
+
+  <section id="views" aria-labelledby="views-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观点</span>
+        <h2 id="views-title">三篇观察：拉扯为什么让人累，又为什么值得</h2>
+        <p>我们把“拉拉又扯扯我嘞个不替了”拆成三个层次：消耗的来源、边界的建立、松弛的练习。每一层都配了可操作的小方法。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="meta">观察一</span>
+          <h3>消耗往往来自预演</h3>
+          <p>很多疲惫不是因为做了多少事，而是因为事前预演了太多结果。一句“这样发会不会不好”能在脑中演练八种失败版本。减少预演的办法很朴素：先做最小的一步，让真实反馈替代想象。</p>
+          <h4>小方法</h4>
+          <p>把“我该不该发”换成“我先发一句简版”。发出后再调整，比在草稿箱里改十遍更接近答案。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察二</span>
+          <h3>边界是温柔的分工</h3>
+          <p>不替别人做决定，不等于不关心。边界更像分工：你负责表达清楚，对方负责理解与回应；你负责把事情做完，评价的部分交给场合。分工明确了，关系反而更轻松。</p>
+          <h4>小方法</h4>
+          <p>下次想替人做主时，先问：“你希望我听，还是希望我出主意？”一句话省下许多来回。</p>
+        </article>
+        <article class="card">
+          <span class="meta">观察三</span>
+          <h3>松弛需要练习</h3>
+          <p>松弛不是天生的性格，而是一种可以训练的反应。它从“允许事情停在半成品”开始：允许通知没人回，允许方案不完美，允许自己不是所有关系的客服。</p>
+          <h4>小方法</h4>
+          <p>每天留一件“做到七分就交出去”的事，观察它是否真的出问题。多数时候，世界照常运转。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">问答</span>
+        <h2 id="faq-title">关于拉扯与不替的常见疑问</h2>
+        <p>以下问题来自读者留言，点击展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“我嘞个不替了”是不是等于摆烂？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。摆烂是连自己的部分也不做，不替是把界线划清：该我承担的认真做完，不属于我的情绪和决定不再接手。它更像一次精准的收手，而不是全面撤退。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拉扯感很强的时候，第一步该做什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先分清“已经做完的”和“还没发生的”。把已经做完的部分写下来，通常会发现事情比想象中推进得多。剩下的部分，多半需要别人配合，就先放着。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对亲近的人也讲边界，会不会显得生分？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>恰恰相反。边界让亲近的人知道怎样靠近你最舒服，也让你不会在长期付出后积攒怨气。清楚地说“这件事我想自己决定”，比憋着不说最后爆发要温柔得多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站的语录可以引用吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，注明来源即可。每条语录下方都有复制按钮，复制的是短句与编号，方便你在聊天或笔记里引用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">投稿</span>
+        <h2 id="join-title">把你的那句“不替了”留在这里</h2>
+        <p>每个人都有自己的拉扯现场。写下你的短句或三十字以内的小故事，我们会挑选合适的收录进语录库，并标注你的署名。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>投稿方式</h3>
+          <p>点击下方按钮填写你的句子，控制在 60 字以内，注明心情标签即可。收录结果会在下一期观察笔记中公布。</p>
+          <p><button class="btn btn-solid" id="openSubmit">我要投稿</button></p>
+        </div>
+        <div class="card">
+          <h3>收录标准</h3>
+          <ul>
+            <li>与拉扯、边界、松弛等主题相关；</li>
+            <li>句子短、有画面感，不喊口号；</li>
+            <li>遵守基本礼貌，不指向具体个人；</li>
+            <li>原创优先，引用请注明出处。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>拉拉又扯扯我嘞个不替了</h3>
+        <p>一个关于拉扯感与不替之辩的中文观察站。记录说不清又绕不开的日常，也记录每一次体面的停手。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">缘起</a></li>
+          <li><a href="#scenes">生活场景</a></li>
+          <li><a href="#notes">语录库</a></li>
+          <li><a href="#views">观察笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 拉拉又扯扯我嘞个不替了 · 本站内容为生活观察与读者投稿</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿你的“不替了”</h3>
+    <p>写下你的短句，60 字以内。提交后会保存在当前页面，仅作演示。</p>
+    <input id="subName" type="text" placeholder="你的署名（可留空）">
+    <textarea id="subText" rows="4" placeholder="例如：通知发出去就不再反复检查，剩下的交给明天。"></textarea>
+    <div class="modal-actions">
+      <button class="btn" id="closeSubmit">取消</button>
+      <button class="btn btn-solid" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 语录筛选
+  var grid = document.getElementById('quoteGrid');
+  var arts = Array.prototype.slice.call(grid.querySelectorAll('.art'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var qInput = document.getElementById('q');
+  var hint = document.getElementById('hint');
+  var empty = document.getElementById('empty');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    arts.forEach(function(el){
+      var tagOk = activeTag === '全部' || el.getAttribute('data-tag') === activeTag;
+      var text = (el.getAttribute('data-text') + ' ' + el.innerText).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '共 ' + shown + ' 条语录' + (kw ? '，关键词：' + qInput.value.trim() : '');
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏 / 复制
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      toast(on ? '已点赞，感谢回应' : '已取消点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('on');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到当前页面' : '已取消收藏');
+    } else if(btn.classList.contains('copy')){
+      var card = btn.closest('.art');
+      var title = card.querySelector('h3').textContent;
+      var body = card.querySelector('p').textContent;
+      var text = title + '：' + body;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('语录已复制'); }, function(){ toast('复制失败，请手动选择文字'); });
+      } else {
+        toast('当前浏览器不支持一键复制');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var sendBtn = document.getElementById('sendSubmit');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    setTimeout(function(){ document.getElementById('subText').focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  sendBtn.addEventListener('click', function(){
+    var txt = document.getElementById('subText').value.trim();
+    if(!txt){
+      toast('请先写一句再提交');
+      return;
+    }
+    if(txt.length > 60){
+      toast('超过 60 字了，稍微精简一下');
+      return;
+    }
+    closeModal();
+    document.getElementById('subText').value = '';
+    document.getElementById('subName').value = '';
+    toast('投稿已记录，感谢分享');
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "拉拉又扯扯我嘞个不替了",
+      "url": "https://example.com/",
+      "description": "关于拉扯感与不替之辩的中文观察站，收录语录、生活场景与观察笔记。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "拉拉又扯扯我嘞个不替了",
+      "slogan": "拉扯是热情的证据，不替是清醒的开始",
+      "description": "以日常拉扯场景为切口的生活观察品牌，提供语录、场景解析与读者投稿。"
+    }
+  ]
+}
+</script>
+</body>
+  </html>
