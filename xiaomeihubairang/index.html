@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小妹虎白_小妹虎白品牌清透护肤_虎白水润精华</title>
+<meta name="description" content="小妹虎白是专注清透水润护肤的国产品牌，以小分子精华与温和配方为核心，为年轻肌肤提供日常保湿、提亮与修护方案，官方资讯与产品解析。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#2f6f6a;
+  --main-dark:#1f4f4b;
+  --accent:#e07a5f;
+  --soft:#f2f7f6;
+  --ink:#22302f;
+  --muted:#5c6f6d;
+  --line:#d9e6e4;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(47,111,106,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.5px}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{color:var(--ink)}
+.section{padding:clamp(48px,7vw,92px) 0}
+.section-soft{background:var(--soft)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:3px;color:var(--accent);font-weight:700;margin-bottom:12px}
+.lead{color:var(--muted);max-width:62ch}
+
+/* 顶部导航 */
+.header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--main-dark);letter-spacing:1px}
+.logo .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--main),#7fc2ba);display:inline-block}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a:focus{color:var(--main);border-color:var(--main);outline:none}
+.nav-cta{background:var(--main);color:#fff;padding:9px 18px;border-radius:999px;font-size:.9rem;transition:background .2s,transform .2s}
+.nav-cta:hover{background:var(--main-dark);transform:translateY(-1px)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:14px 0;border-bottom:1px dashed var(--line);font-size:1rem}
+.mobile-menu a:last-child{border-bottom:0}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eaf4f2 0%,#f7fbfa 55%,#fdf1ec 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:clamp(40px,6vw,86px) 0}
+.hero h1{margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--main);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:rgba(224,122,95,.22);z-index:-1;border-radius:6px}
+.hero p{color:var(--muted);margin-bottom:26px;max-width:52ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:all .22s}
+.btn-primary{background:var(--main);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);color:var(--main)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-size:.85rem;color:var(--main-dark);font-weight:600;border-left:4px solid var(--accent)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.stat strong{display:block;font-size:1.4rem;color:var(--main-dark)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* 卡片通用 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd9d5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:20px}
+.card-body h3{margin-bottom:8px}
+.card-body p{font-size:.92rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.72rem;color:var(--main-dark);background:var(--soft);border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+
+/* 关键词筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+.search-line{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.search-line input{flex:1 1 240px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;font-size:.95rem;outline:none;transition:border-color .2s,box-shadow .2s}
+.search-line input:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(47,111,106,.14)}
+.result-hint{font-size:.85rem;color:var(--muted)}
+.empty-tip{display:none;padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px;margin-top:22px}
+
+/* 文章列表 */
+.post-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:36px}
+.post{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;transition:box-shadow .25s,transform .25s}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.post img{width:120px;height:120px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.post h3{font-size:1.02rem;margin-bottom:6px}
+.post p{font-size:.88rem;color:var(--muted)}
+.post .meta{font-size:.76rem;color:#8aa19e;margin-top:8px}
+
+/* FAQ */
+.faq{margin-top:34px;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;text-align:left;padding:20px 0;font-size:1.02rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer}
+.faq-q:hover{color:var(--main)}
+.faq-q .ico{flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s,color .25s}
+.faq-item.open .faq-q .ico{background:var(--main);color:#fff;transform:rotate(45deg);border-color:var(--main)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 0 20px;color:var(--muted);font-size:.93rem}
+
+/* 互动区 */
+.action-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+.act-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;color:var(--ink);transition:all .2s}
+.act-btn:hover{border-color:var(--main);color:var(--main)}
+.act-btn.liked{background:#fdeee9;border-color:var(--accent);color:#b6533a}
+.act-btn.saved{background:#eaf4f2;border-color:var(--main);color:var(--main-dark)}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--main-dark);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+.footer{background:#1c3a37;color:#cfe4e1;padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.footer p,.footer a{font-size:.88rem;color:#b9d4d0}
+.footer a:hover{color:#fff}
+.footer li{margin-bottom:8px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.8rem;color:#9dbcb8}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--main);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:100}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .post-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{display:none}
+  .nav-cta{display:none}
+  .burger{display:flex}
+  .stat-row{grid-template-columns:1fr;gap:10px}
+  .cards{grid-template-columns:1fr}
+  .post{flex-direction:column}
+  .post img{width:100%;height:180px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:8px;bottom:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <div class="nav">
+      <a href="#top" class="logo"><span class="dot"></span>小妹虎白</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#intro">品牌解读</a>
+        <a href="#products">系列产品</a>
+        <a href="#insight">护肤观察</a>
+        <a href="#story">用户故事</a>
+        <a href="#faq">常见问答</a>
+      </nav>
+      <a href="#contact" class="nav-cta">预约体验</a>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#intro">品牌解读</a>
+      <a href="#products">系列产品</a>
+      <a href="#insight">护肤观察</a>
+      <a href="#story">用户故事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">预约体验</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">清透水润 · 温和日常</span>
+        <h1 id="heroTitle">小妹虎白，让肌肤回到<em>清透水润</em>的日常</h1>
+        <p>小妹虎白以“少一点负担、多一分水感”为研发初衷，围绕小分子保湿、温和提亮与屏障养护，做适合年轻肌肤长期使用的清透护肤方案。我们相信，好的肌肤状态不需要繁复叠加，而是每一天都被温柔对待。</p>
+        <div class="btn-row">
+          <a href="#products" class="btn btn-primary">了解产品系列</a>
+          <a href="#intro" class="btn btn-ghost">品牌解读</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><strong>12 年</strong><span>配方研发积累</span></div>
+          <div class="stat"><strong>26 城</strong><span>线下体验覆盖</span></div>
+          <div class="stat"><strong>94%</strong><span>用户复购意愿</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=80" alt="小妹虎白清透水润精华产品静物展示，浅色背景与绿植点缀" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">小妹虎白 · 水润精华日常护理</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌解读 -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <span class="eyebrow">品牌解读</span>
+      <h2 id="introTitle">小妹虎白是怎样一个护肤品牌</h2>
+      <p class="lead">小妹虎白定位为面向年轻肌肤的清透护肤品牌，主张温和、精简、可持续的日常护理方式。品牌名中的“虎白”取意于虎纹般清晰有序的护肤节奏，以及白色所象征的干净与澄澈；我们希望每一次护肤都像整理心情一样，简洁、稳定、有分寸。</p>
+
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80" alt="小妹虎白配方研发中的实验室台面与透明玻璃器皿" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">配方理念</span>
+            <h3>小分子保湿为基底</h3>
+            <p>小妹虎白优先选择分子量较小的保湿成分组合，帮助肌肤在日常护理中获得更轻盈的水感体验，减少厚重叠加带来的黏腻负担。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="小妹虎白温和护肤产品的日常使用场景与柔和光线" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">温和原则</span>
+            <h3>减少不必要的添加</h3>
+            <p>在保证功效稳定性的前提下，小妹虎白持续精简配方结构，回避高刺激思路，让敏感期与换季阶段的肌肤也能获得相对温和的护理选择。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="小妹虎白品牌清透质地的护肤精华滴落特写" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">使用体验</span>
+            <h3>清透质地与日常节奏</h3>
+            <p>小妹虎白关注产品在真实生活里的使用感：吸收速度、叠加顺序、是否影响后续上妆，这些细节决定了护肤能否被长期坚持。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 + 筛选 -->
+  <section class="section section-soft" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <span class="eyebrow">系列产品</span>
+      <h2 id="productsTitle">小妹虎白产品系列与适用场景</h2>
+      <p class="lead">从晨间打底到夜间修护，小妹虎白围绕“清透水润”形成了一套可自由组合的护理结构。你可以按肤质与使用场景筛选，快速找到更贴近自己需求的单品。</p>
+
+      <div class="search-line">
+        <input type="search" id="searchInput" placeholder="搜索产品名称或功效，例如：精华、保湿、修护" aria-label="搜索小妹虎白产品">
+        <span class="result-hint" id="resultHint">共 6 款产品</span>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="保湿">保湿补水</button>
+        <button class="chip" data-filter="修护">屏障修护</button>
+        <button class="chip" data-filter="提亮">温和提亮</button>
+        <button class="chip" data-filter="清洁">日常清洁</button>
+      </div>
+
+      <div class="cards" id="productGrid">
+        <article class="card" data-cat="保湿" data-name="小妹虎白清透水润精华">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="小妹虎白清透水润精华瓶身，透明质地与浅绿背景" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">保湿补水</span>
+            <h3>小妹虎白清透水润精华</h3>
+            <p>主打小分子保湿组合，上脸轻盈易吸收，适合晨间打底与换季补水，帮助肌肤维持柔软水润的触感。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="修护" data-name="小妹虎白舒缓修护乳">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="小妹虎白舒缓修护乳液产品，白色瓶身置于自然光下" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">屏障修护</span>
+            <h3>小妹虎白舒缓修护乳</h3>
+            <p>质地柔润但不厚重，适合夜间使用与干燥环境下的屏障养护，帮助缓解紧绷与粗糙感。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="提亮" data-name="小妹虎白透亮安瓶">
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=80" alt="小妹虎白透亮安瓶精华，玻璃瓶与柔和光影" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">温和提亮</span>
+            <h3>小妹虎白透亮安瓶</h3>
+            <p>面向暗沉与熬夜肌肤设计，配合日常防晒使用，帮助肤色呈现更均匀通透的视觉效果。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="清洁" data-name="小妹虎白氨基酸洁面">
+          <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=700&q=80" alt="小妹虎白氨基酸洁面泡沫，使用中的细腻泡沫特写" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">日常清洁</span>
+            <h3>小妹虎白氨基酸洁面</h3>
+            <p>以温和表活体系完成日常清洁，洗后不易紧绷，适合早晚使用，也适合卸除轻薄防晒。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="保湿" data-name="小妹虎白水感面霜">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=80" alt="小妹虎白水感面霜质地与涂抹质感展示" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">保湿补水</span>
+            <h3>小妹虎白水感面霜</h3>
+            <p>锁水封层但不闷，适合空调房与秋冬交替时使用，可与精华叠加形成稳定保湿节奏。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="修护" data-name="小妹虎白屏障精华油">
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80" alt="小妹虎白屏障精华油滴管瓶与金色油滴特写" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">屏障修护</span>
+            <h3>小妹虎白屏障精华油</h3>
+            <p>少量即够的护理油，用于夜间局部叠加，帮助干性肌肤在干燥季节维持柔软度与光泽感。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的产品，换个关键词试试，或点击“全部”查看完整系列。</p>
+    </div>
+  </section>
+
+  <!-- 护肤观察 -->
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <span class="eyebrow">护肤观察</span>
+      <h2 id="insightTitle">小妹虎白护肤观察与日常解析</h2>
+      <p class="lead">我们把关于清透护肤的经验整理成可读的观察笔记，帮助你在信息过载的护肤环境里，建立更清晰的判断标准。</p>
+
+      <div class="post-list">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=400&q=80" alt="晨间护肤流程中的保湿精华使用场景" loading="lazy" width="400" height="400">
+          <div>
+            <h3>为什么晨间护肤更适合“轻薄保湿”</h3>
+            <p>小妹虎白在多次使用反馈中发现，晨间护理若叠加过多油性成分，容易影响后续防晒与底妆的服帖度。以清透水润精华打底，再配合轻薄乳霜封层，往往更符合通勤场景的真实需求。</p>
+            <p class="meta">护肤观察 · 2026 年 11 月</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=400&q=80" alt="换季时面部肌肤补水护理的柔和画面" loading="lazy" width="400" height="400">
+          <div>
+            <h3>换季紧绷感，先从减少叠加开始</h3>
+            <p>换季不适常常不是“用得不够”，而是叠加过多。小妹虎白建议在肌肤状态波动时回到洁面、保湿、防晒三步，稳定之后再逐步恢复功效型产品，给屏障留出调整空间。</p>
+            <p class="meta">换季护理 · 2026 年 11 月</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1503236823255-94609f598e71?auto=format&fit=crop&w=400&q=80" alt="夜间护肤修护产品与安静环境中的使用场景" loading="lazy" width="400" height="400">
+          <div>
+            <h3>夜间修护的关键在“节奏”而非“浓度”</h3>
+            <p>小妹虎白更关注长期坚持带来的稳定状态。夜间修护乳与精华油可按区域少量使用，T 区与两颊分别对待，比一次性高浓度叠加强调更可持续。</p>
+            <p class="meta">夜间修护 · 2026 年 10 月</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=400&q=80" alt="清透护肤质地对比与产品质感展示" loading="lazy" width="400" height="400">
+          <div>
+            <h3>看懂“清透”与“水润”的真实差别</h3>
+            <p>清透更偏向使用感与视觉通透，水润则关系到角质层含水量。小妹虎白在产品设计上同时兼顾两者：先让质地轻盈好吸收，再通过持续保湿让肌肤看起来更有光泽。</p>
+            <p class="meta">成分解析 · 2026 年 10 月</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户故事 + 互动 -->
+  <section class="section section-soft" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <span class="eyebrow">用户故事</span>
+      <h2 id="storyTitle">真实使用节奏，来自小妹虎白用户</h2>
+      <p class="lead">我们把不同肤质、不同城市生活节奏下的使用记录整理出来，希望你能从中找到适合自己的那一种。以下记录来自品牌体验计划参与者的日常分享。</p>
+
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="年轻用户在清晨使用小妹虎白保湿精华" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">混合肌 · 上海</span>
+            <h3>“早上一支精华就够清爽”</h3>
+            <p>小林把晨间护理压缩成洁面、水润精华、防晒三步，通勤后底妆更服帖。她说小妹虎白最打动她的是不抢后续产品的戏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="用户在夜间使用小妹虎白修护乳进行面部护理" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">干性肌 · 成都</span>
+            <h3>“换季终于不再急着换一整套”</h3>
+            <p>阿雅在换季时只增加修护乳与少量精华油，紧绷感缓解明显。她习惯把使用感受记录在日历里，观察一个完整的季节周期。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=700&q=80" alt="用户在户外活动后使用小妹虎白温和清洁产品" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">油性肌 · 深圳</span>
+            <h3>“清洁做对了，后面都轻松”</h3>
+            <p>周然长期在湿热环境通勤，改用氨基酸洁面后洗后不紧绷，配合水感面霜的薄涂法，午后泛油的情况更容易管理。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-bar" aria-label="内容互动">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏本篇</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于小妹虎白的常见问题</h2>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小妹虎白适合什么肤质使用？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>小妹虎白整体配方偏向温和清透，适合大多数年轻肌肤日常使用。干性肌肤可重点搭配修护乳与精华油，油性肌肤可从水润精华与氨基酸洁面开始，敏感期建议先做局部试用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清透水润精华可以和其他品牌产品叠加吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>可以。小妹虎白的质地设计以轻盈打底为主，通常放在洁面之后、乳霜之前使用。若同时使用高浓度功效产品，建议间隔几分钟，观察肌肤耐受情况再逐步调整顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多久能看到肤色通透感的变化？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>护肤是长期过程。坚持早晚基础护理并配合防晒，通常在四到六周内更容易观察到肤色均匀度与水润感的变化，具体节奏因人而异，不必追求短期强刺激效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小妹虎白产品如何存放更合适？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>建议置于阴凉干燥处，避免阳光直射与高温环境。精华油类产品使用后请拧紧瓶盖，开封后尽量在建议期限内用完，以保持质地与使用体验的稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下可以体验小妹虎白的产品吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>目前小妹虎白在多个城市的合作体验空间提供试用服务，可通过页面下方的预约入口提交需求，我们会根据城市与时间安排体验并回复确认信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section section-soft" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <span class="eyebrow">预约体验</span>
+      <h2 id="contactTitle">和小妹虎白一起，建立清透的日常</h2>
+      <p class="lead">留下你的城市与肤质需求，我们会提供更贴近你生活节奏的护理建议。也欢迎关注小妹虎白的后续新品与护肤观察更新。</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">体验预约</span>
+            <h3>线下试用申请</h3>
+            <p>覆盖 26 座城市的合作体验空间，可预约基础肤质咨询与产品试用，建议提前三个工作日提交需求。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">内容订阅</span>
+            <h3>护肤观察通讯</h3>
+            <p>每月整理一次清透护肤相关的使用记录与产品解析，帮助你在换季与作息变化时做出更从容的选择。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">合作咨询</span>
+            <h3>品牌与渠道合作</h3>
+            <p>小妹虎白开放内容共创与渠道合作，欢迎围绕温和护肤、清透日常与年轻肌肤护理展开长期沟通。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小妹虎白</h3>
+        <p>小妹虎白专注清透水润的日常护肤，以温和配方与小分子保湿为核心，为年轻肌肤提供可持续的护理选择。页面内容为品牌资讯与护肤观察整理。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">品牌解读</a></li>
+          <li><a href="#products">系列产品</a></li>
+          <li><a href="#insight">护肤观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>小妹虎白</li>
+          <li>清透水润精华</li>
+          <li>温和护肤方案</li>
+          <li>屏障修护日常</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小妹虎白 品牌官方网站</span>
+      <span>清透水润 · 温和日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "小妹虎白",
+  "description": "小妹虎白是专注清透水润护肤的品牌，以小分子保湿、温和配方与屏障养护为核心，为年轻肌肤提供日常护理方案。",
+  "slogan": "清透水润，温和日常",
+  "url": "https://www.xiaomeihubai.example",
+  "foundingDate": "2014",
+  "areaServed": "CN",
+  "knowsAbout": ["保湿补水", "屏障修护", "温和提亮", "日常清洁"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 产品筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = kw === '' || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '共 ' + visible + ' 款产品';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢点赞，已记录你的喜欢' : '已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本篇';
+    showToast(saved ? '已收藏，可在下次访问时找回' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = link;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('可分享到微信、微博或复制链接发送给朋友');
+  });
+
+  // FAQ 展开折叠
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
